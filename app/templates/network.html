@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% block content %}
+<section class="banner"><h1>网络配置</h1><p>配置无线网络参数、联网模式与访客 Wi-Fi</p></section>
+<div class="notice ok">网络配置已保存，参数更新成功</div>
+<section class="grid two"><div class="card"><h3>无线网络设置</h3><label>SSID</label><input value="CPE-X1000_Home"><label>无线密码</label><input value="********"><label>联网模式</label><select><option>PPPoE</option></select><button>保存配置</button></div><div class="card"><h3>当前配置摘要</h3><p>SSID: CPE-X1000_Home</p><p>模式: PPPoE</p><p>DNS: 自动获取</p></div></section>
+{% endblock %}

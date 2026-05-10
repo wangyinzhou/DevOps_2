@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% block content %}
+<section class="banner"><h1>固件升级</h1><p>校验固件文件命名规范，模拟升级前检查</p></section>
+<div class="notice ok">固件命名校验通过，文件可用于升级流程</div>
+<section class="grid two"><div class="card"><h3>固件文件校验</h3><label>固件文件名</label><input value="cpe_gateway_v1.2.3.bin"><p>状态: <span class="ok">validated</span></p><button>开始校验</button></div><div class="card"><h3>当前升级信息</h3><p>当前版本: v1.2.2</p><p>目标版本: v1.2.3</p><p>校验状态: 已通过</p></div></section>
+{% endblock %}

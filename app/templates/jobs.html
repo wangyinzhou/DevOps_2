@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% block content %}
+<section class="banner"><h1>升级任务</h1><p>选择固件制品并触发升级任务</p></section>
+<div class="notice ok">升级任务执行完成，设备已恢复在线并通过检查</div>
+<section class="card"><h3>创建升级任务</h3><label>制品</label><input value="cpe_gateway_v1.2.3.bin"><label>设备地址</label><input value="127.0.0.1:5000"><button>创建并执行任务</button></section>
+{% endblock %}

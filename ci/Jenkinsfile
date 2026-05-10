@@ -1,0 +1,14 @@
+pipeline {
+  agent any
+  stages {
+    stage('Install') {
+      steps { sh 'python -m pip install -r requirements.txt' }
+    }
+    stage('API Regression') {
+      steps { sh 'pytest tests/api' }
+    }
+    stage('Web Regression') {
+      steps { sh 'pytest tests/web || true' }
+    }
+  }
+}

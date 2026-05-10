@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mock CPE 智能网关 Web 管理平台</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">📶 Mock CPE 智能网关 Web 管理平台</div>
+  <div class="user">👤 admin</div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <a class="item {% if page=='dashboard' %}active{% endif %}" href="/dashboard">控制台</a>
+    <a class="item {% if page=='network' %}active{% endif %}" href="/network">网络配置</a>
+    <a class="item {% if page=='upgrade' %}active{% endif %}" href="/upgrade">固件升级</a>
+    <a class="item {% if page=='firmware' %}active{% endif %}" href="/firmware">固件制品</a>
+    <a class="item {% if page=='jobs' %}active{% endif %}" href="/jobs">升级任务</a>
+  </aside>
+  <main class="content">{% block content %}{% endblock %}</main>
+</div>
+</body>
+</html>
