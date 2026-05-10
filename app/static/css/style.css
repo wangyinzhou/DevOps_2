@@ -1,0 +1,11 @@
+body{font-family:"Microsoft YaHei",sans-serif;margin:0;background:#f5f8ff;color:#1f3768}
+.topbar{height:70px;display:flex;justify-content:space-between;align-items:center;padding:0 24px;background:#fff;border-bottom:1px solid #dfe6f3}
+.layout{display:flex}.sidebar{width:220px;background:#fff;min-height:calc(100vh - 70px);padding:16px;border-right:1px solid #dfe6f3}
+.item{display:block;padding:12px;border-radius:10px;color:#2f4c80;text-decoration:none;margin-bottom:8px}.item.active{background:#eaf1ff;color:#1565ff;font-weight:700}
+.content{flex:1;padding:18px}.banner{background:linear-gradient(120deg,#edf3ff,#d8e8ff);border:1px solid #cdddf8;padding:20px;border-radius:12px}
+.grid{display:grid;gap:14px;margin-top:14px}.four{grid-template-columns:repeat(4,1fr)}.two{grid-template-columns:2fr 1fr}
+.card{background:#fff;border:1px solid #e0e7f2;border-radius:12px;padding:16px;box-shadow:0 2px 6px rgba(64,96,160,.08)}
+.notice{margin-top:14px;padding:12px;border-radius:10px;border:1px solid #b8e0c9;background:#eefaf2}.ok{color:#12924f}
+input,select,button{width:100%;padding:10px;margin:6px 0 10px;border-radius:8px;border:1px solid #c9d6ec}button{background:#1565ff;color:#fff;font-weight:700}
+.login-bg{height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(150deg,#e8f1ff,#cedffc)}
+.login-card{width:560px;background:#fff;padding:36px;border-radius:18px;box-shadow:0 12px 24px rgba(22,63,133,.15)}

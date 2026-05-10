@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% block content %}
+<section class="banner"><h1>欢迎，admin</h1><p>这是您的设备控制台</p></section>
+<section class="grid four"><div class="card">设备型号<br><b>CPE-X1000</b></div><div class="card">固件版本<br><b>v1.2.3</b></div><div class="card">运行时间<br><b>12天 08小时</b></div><div class="card">WAN 状态<br><b class="ok">在线</b></div></section>
+<section class="grid two"><div class="card"><h3>在线终端列表</h3><table><tr><th>终端</th><th>IP</th><th>频段</th></tr><tr><td>办公电脑-01</td><td>192.168.1.101</td><td>5GHz</td></tr><tr><td>手机-张三</td><td>192.168.1.102</td><td>5GHz</td></tr></table></div><div class="card"><h3>最近活动</h3><ul><li>用户 admin 登录成功</li><li>网络配置已保存</li><li>升级任务已创建</li></ul></div></section>
+{% endblock %}
